@@ -1,0 +1,13 @@
+channel:
+  channel_id: -1003794344428
+  link: https://t.me/+uzql3FuErvBmOTA5
+  required: true
+database:
+  path: ./data/lottery.db
+group:
+  chat_id: -1003822889918
+  creator_id: 8629377291
+  link: https://t.me/+QVGcwibWw9EyNjIx
+telegram:
+  bot_token: "YOUR_BOT_TOKEN_HERE"
+timezone: Asia/Shanghai

@@ -1,0 +1,15 @@
+[Unit]
+Description=Telegram Lottery Bot
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/root/.openclaw/workspace/telegram_lottery_bot
+ExecStart=/usr/bin/python3 bot.py
+Restart=always
+RestartSec=10
+StandardOutput=append:/tmp/lottery_bot.log
+StandardError=append:/tmp/lottery_bot.log
+
+[Install]
+WantedBy=multi-user.target
